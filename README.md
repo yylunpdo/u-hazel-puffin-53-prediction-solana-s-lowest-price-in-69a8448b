@@ -1,31 +1,30 @@
 # Prediction: Solana's Lowest Price in the Next 24 Hours
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun)
-
 Entry for the make.fun bounty
 `u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b`.
 
-## The call
+See the bounty at https://make.fun.
+
+## Prediction
 
 > SOL lowest $56.40 in the next 24h — the slide from $59.75 keeps
 > bleeding into the $56 support with no bounce yet.
 
-One exact number, one concrete reason. Spot SOL was $58.99 when the call
-was set (CoinGecko simple/price, 8 Dec 2026 ~23:18 WIB), down from $59.75
-earlier in the evening and $58.95 an hour before — a steady slide with no
-bounce, so the next 24-hour low is called just below the $56 support shelf.
+SOL's lowest price in the next 24 hours: **$56.40**.
 
-## How it runs
+## Basis
+
+Spot SOL was $59.75 USD, then $58.99 USD on a later check — a steady
+downward slide with no bounce yet, heading toward the $56 support zone.
+The call is for the low to reach $56.40, just into that support area.
+
+## How to run
 
 ```sh
 python3 main.py
 ```
 
-`main.py` is deterministic, standard library only, no network access. It
-writes the single prediction line to `/output/entry.txt` (UTF-8, 113
-characters, one line, within the 1–180 character gate). The program asserts
-the length itself before writing, so a bad line can never be shipped.
-
-## License
-
-MIT — see `LICENSE`.
+The program is Python 3, standard library only, and deterministic — no
+network access, no randomness, so every run produces the same file. It
+creates `/output` if needed and writes the prediction as a single line of
+text to `/output/entry.txt` (UTF-8, 113 characters, no trailing newline).
